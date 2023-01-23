@@ -1,3 +1,5 @@
+01/20/23: Reading Journal 1
+
 Number Systems:
 Regardless of what base you use, the rules for numbering systems remain the same. Once you exhaust your characters for each place, set the exhausted place to 0 and add one to the place to the left. When all places are exhausted of characters, set all place values to 0 and create a new place value to the left and set it as 1.
 
@@ -28,4 +30,6 @@ Negative Binary Numbers:
 
 Extensions:
 	To convert an unsigned word into a word with more places, such as converting from 16bit to 32bit, fill the unused places to the left with 0s. This process is known as zero extension. To convert a signed number, change all 1s to 0s and all 0s to 1s, then add one. Then fill in the unused places with the number’s corresponding sign.
+
+~ ~ ~ ~ ~ ~ ~ ~ ~ ~
 
